@@ -13,7 +13,7 @@
 // agent's own voice ("I've paused myself"), and end on the deadpan twist
 // that the agent is now waiting for its human to decide its fate — the
 // laugh lands last, and it is the agent trying not to get switched off.
-// 19 words, 106 characters, one line.
+// 20 words, 114 characters, one line.
 //
 // This program validates the line against the sealed gate (1..140 UTF-8
 // characters, not only whitespace, a single line, at most 20 words),
